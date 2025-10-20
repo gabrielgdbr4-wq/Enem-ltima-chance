@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redação Nota 1000 – Reta Final ENEM</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        color: #333333;
+        line-height: 1.6;
+    }
+    header {
+        background-color: #0056b3;
+        color: #ffffff;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+    }
+    header p {
+        font-size: 1.2em;
+    }
+    section {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+    h2 {
+        color: #0056b3;
+        margin-bottom: 20px;
+    }
+    ul {
+        margin-left: 20px;
+    }
+    .button {
+        display: inline-block;
+        background-color: #ff9900;
+        color: #fff;
+        padding: 15px 25px;
+        margin-top: 20px;
+        font-size: 1.2em;
+        text-decoration: none;
+        border-radius: 5px;
+        position: relative;
+        z-index: 10;
+    }
+    .button:hover {
+        background-color: #e68a00;
+    }
+    .testimonial {
+        background-color: #f2f2f2;
+        padding: 20px;
+        margin: 20px 0;
+        border-left: 5px solid #0056b3;
+        display: none;
+    }
+    .testimonial.active {
+        display: block;
+    }
+    #urgency {
+        background-color: #ff0000;
+        color: #fff;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+        font-size: 1.2em;
+    }
+    .guarantee {
+        background-color: #e6f0ff;
+        padding: 20px;
+        text-align: center;
+        border: 2px solid #0056b3;
+        margin: 20px 0;
+        font-weight: bold;
+    }
+    @media (max-width: 600px) {
+        .button {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            text-align: center;
+            font-size: 1.5em;
+            padding: 15px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Redação Nota 1000 – Reta Final ENEM</h1>
+    <p>O passo a passo definitivo para dominar a redação e garantir a nota máxima na última semana de estudos!</p>
+</header>
+
+<div id="urgency">⏰ Últimas unidades disponíveis! Garanta agora!</div>
+
+<section>
+    <h2>Por que este material é indispensável?</h2>
+    <ul>
+        <li>Exclusivo para quem está na <strong>reta final do ENEM</strong></li>
+        <li>Estruturado em <strong>passo a passo prático</strong>, sem enrolação</li>
+        <li>Inclui <strong>simulados, estratégias de argumentação, conectores e checklist de revisão</strong></li>
+        <li>Focado em <strong>resultado rápido</strong>: melhore sua redação em poucos dias</li>
+        <li>Método testado por estudantes que garantiram <strong>nota 900+</strong></li>
+    </ul>
+</section>
+
+<section>
+    <h2>O que você vai receber</h2>
+    <ul>
+        <li><strong>Simulado completo de redação ENEM 2025:</strong> interpretação do tema, planejamento, construção de argumentos, conectores, conclusão e espaço para prática</li>
+        <li><strong>Gabarito detalhado</strong> para conferir respostas corretas</li>
+        <li><strong>Checklist de revisão final:</strong> ortografia, coerência, coesão e proposta de intervenção</li>
+        <li><strong>Dicas exclusivas da reta final:</strong> organizar tempo, criar argumentos rápidos, garantir nota máxima</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Benefícios</h2>
+    <ul>
+        <li>Redação mais <strong>clara e organizada</strong></li>
+        <li>Argumentos mais <strong>fortes e consistentes</strong></li>
+        <li>Mais <strong>confiança e segurança</strong> para o dia da prova</li>
+        <li><strong>Economia de tempo</strong> com estudo direcionado</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Bônus Exclusivo</h2>
+    <ul>
+        <li>Guia rápido de <strong>conectores e frases prontas</strong> para nota máxima</li>
+        <li>Espaço para <strong>rascunho digital ou impresso</strong></li>
+        <li>Dicas finais de <strong>última semana</strong> para revisão eficiente</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Garantia</h2>
+    <div class="guarantee">
+        Satisfação 100% garantida ou seu dinheiro de volta! Sem risco para você.
+    </div>
+</section>
+
+<section>
+    <h2>Depoimentos</h2>
+    <div class="testimonial active" id="testimonial1">
+        <p>“Seguindo o passo a passo, consegui organizar minhas ideias e minha redação evoluiu muito. Nota 950 garantida!” – Mariana S.</p>
+    </div>
+    <div class="testimonial" id="testimonial2">
+        <p>“Simples, direto e extremamente eficiente. Salvou minha reta final de estudos.” – João P.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Investimento</h2>
+    <p><strong>Valor especial de lançamento:</strong> R$39,90</p>
+    <p>Pagamento seguro via <strong>Kirvano/Herospark</strong></p>
+</section>
+
+<section>
+    <h2>Como adquirir</h2>
+    <p>1. Clique no botão abaixo</p>
+    <p>2. Realize o pagamento seguro</p>
+    <p>3. Baixe o material imediatamente e comece a treinar</p>
+    <!-- Substitua pelo link de checkout do produto Kirvano -->
+    <a href="SEU_LINK_KIRVANO_AQUI" class="button">Quero Minha Redação Nota 1000</a>
+</section>
+
+<script>
+    // Carrossel simples de depoimentos
+    let current = 0;
+    const testimonials = document.querySelectorAll('.testimonial');
+    setInterval(() => {
+        testimonials[current].classList.remove('active');
+        current = (current + 1) % testimonials.length;
+        testimonials[current].classList.add('active');
+    }, 5000);
+</script>
+
+</body>
+</html>
